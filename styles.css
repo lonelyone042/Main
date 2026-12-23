@@ -30,15 +30,16 @@ label{
     font-weight: bold;
 }
 select{
-    border-width: 40%;
+    border-width: 5px;
     padding: 4px 3px 2px 3px;
-    border-style:dotted
+    border-style:double
+    margin
     
 }
 textarea{
-    border-width: 60%;
+    border-width: 40%;
     padding: 4px 3px 2px 3px;
-    border-style:dotted
+    border-style:solid;
 }
 #button{
     background-color: #33bb2f;
