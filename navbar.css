@@ -1,11 +1,33 @@
 nav{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
     background-color: #222;
     padding: 10px 20px;
 }
 nav h2{
     color: aliceblue;
+    
 }
-.links
+.links{
+    display: flex;
+    gap: 20px;
+}
+.links a{
+color: antiquewhite;
+text-decoration: none;
+}
+.links a:hover{
+color: green;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 8px;
+}
